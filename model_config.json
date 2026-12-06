@@ -1,0 +1,1 @@
+{"encoder": "sentence-transformers/paraphrase-multilingual-mpnet-base-v2", "pool": "mean", "max_len": 160, "bin_s": 300, "trained_with": "MLP+sampler", "encoder_key": "mpnet"}
